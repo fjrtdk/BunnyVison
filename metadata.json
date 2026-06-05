@@ -1,0 +1,6 @@
+{
+  "name": "BunnyVision",
+  "description": "Experience the world through the eyes of a rabbit with real-time dichromatic color simulation, visual acuity controls, and frontal blind spot rendering.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

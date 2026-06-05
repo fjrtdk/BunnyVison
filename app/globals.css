@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), sans-serif;
+  --font-display: var(--font-display), sans-serif;
+  --font-serif: var(--font-serif), serif;
+  
+  --color-natural-cream: #f2ede4;
+  --color-natural-forest: #3a4d3f;
+  --color-natural-ocher: #a88a64;
+  --color-natural-sage: #5b7b61;
+  --color-natural-clay: #e5dfd3;
+  --color-natural-dark: #2d3a2d;
+  --color-natural-border: #d4cdc1;
+
+  --color-rabbit-light: #f5f2eb;
+  --color-rabbit-beige: #e5dfd3;
+  --color-rabbit-earth: #8b7355;
+  --color-rabbit-dark: #3a322d;
+}
+
+/* Custom styling for slider tracks and scrollbars corresponding to Natural Tones */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-natural-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-natural-sage);
+  border-radius: 4px;
+  border: 2px solid var(--color-natural-cream);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-natural-forest);
+}
+
+/* Base custom interactive tweaks for sliders overlay range */
+input[type="range"] {
+  background: #d4cdc1;
+}
